@@ -284,7 +284,6 @@ export default function IslandTycoonMath() {
       }}
     >
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700;900&display=swap');
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
         @keyframes shake { 0%,100%{transform:translateX(0)} 10%{transform:translateX(-8px)} 20%{transform:translateX(8px)} 30%{transform:translateX(-6px)} 40%{transform:translateX(6px)} 50%{transform:translateX(-4px)} 60%{transform:translateX(4px)} }
         @keyframes particleFly { 0%{opacity:1;transform:translateY(0) scale(1)} 100%{opacity:0;transform:translateY(-120px) scale(0.3)} }
@@ -404,7 +403,7 @@ export default function IslandTycoonMath() {
             onClick={() => setView(tab.key)}
             style={{
               flex: 1, padding: "8px 6px", fontSize: 12, fontWeight: 700,
-              border: "none", borderRadius: 12, cursor: "pointer",
+              borderRadius: 12, cursor: "pointer",
               fontFamily: "inherit",
               background: view === tab.key
                 ? "linear-gradient(135deg, rgba(255,215,0,0.25), rgba(255,165,0,0.15))"
